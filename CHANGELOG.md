@@ -4,6 +4,7 @@
 
 Version   | Date |Changes
 ---------- | ---------- |  ----------
+1.0.8		 | 2026-11-30 | Updated iOS SDK to 3.12.0 and Android SDK to 3.13.0
 1.0.7		 | 2026-10-15 | Updated iOS SDK to 3.11.1 and Android SDK to 3.11.3 <br/> Added `optIntoVideoRecordings`, `optOutOfVideoRecordings` and `optInVideoRecordingStatus` for both platforms <br/> Deprecated `optIntoSchematicRecordings`, `optOutOfSchematicRecordings` and `optInSchematicRecordingStatus` <br/> Added `enableImprovedWebViewCapture` configuration option for both platforms
 1.0.5		 | 2026-03-24 | Updated iOS SDK to 3.7.11 and Android SDK to 3.8.14
 1.0.4		 | 2024-12-24 | Updated iOS SDK to 3.6.20 and Android SDK to 3.6.36
