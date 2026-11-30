@@ -7,5 +7,5 @@ rootProject.allprojects {
 }
 
 dependencies {
-    implementation 'com.uxcam:uxcam:3.11.3'
+    implementation 'com.uxcam:uxcam:3.13.0'
 }
