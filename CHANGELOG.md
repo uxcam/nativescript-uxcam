@@ -4,6 +4,7 @@
 
 Version   | Date |Changes
 ---------- | ---------- |  ----------
+2.0.0		 | 2026-11-30 | **Breaking:** iOS UXCam SDK is now integrated via Swift Package Manager (SPM) only; CocoaPods support is removed (`1.0.8` is the last version that uses CocoaPods) <br/> **Breaking:** Requires NativeScript CLI 8.9.0 or newer <br/> **Breaking:** Minimum iOS version raised to 15.0 <br/> Uses iOS SDK 3.12.0 and Android SDK 3.13.0 <br/> `startWithConfiguration` now throws a descriptive error if the UXCam iOS SDK is not linked <br/> Upgrading: remove any `pod 'UXCam'` from your app's Podfile and run `ns clean`
 1.0.8		 | 2026-11-30 | Updated iOS SDK to 3.12.0 and Android SDK to 3.13.0
 1.0.7		 | 2026-10-15 | Updated iOS SDK to 3.11.1 and Android SDK to 3.11.3 <br/> Added `optIntoVideoRecordings`, `optOutOfVideoRecordings` and `optInVideoRecordingStatus` for both platforms <br/> Deprecated `optIntoSchematicRecordings`, `optOutOfSchematicRecordings` and `optInSchematicRecordingStatus` <br/> Added `enableImprovedWebViewCapture` configuration option for both platforms
 1.0.5		 | 2026-03-24 | Updated iOS SDK to 3.7.11 and Android SDK to 3.8.14
