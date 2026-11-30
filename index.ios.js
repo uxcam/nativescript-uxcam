@@ -1,6 +1,6 @@
 
 const PLUGIN_NAME = "nativescript";
-const PLUGIN_VERSION = "1.0.8";
+const PLUGIN_VERSION = "2.0.0";
 
 export class NSUXCam {
     /**
@@ -10,6 +10,13 @@ export class NSUXCam {
      *  @parameter configuration   The configuration to identify your UXCam app - find appKey in the UXCam dashboard for your account 
      */
     static startWithConfiguration(configuration) {
+        if (typeof UXCam === "undefined") {
+            throw new Error(
+                "[nativescript-uxcam] The UXCam iOS SDK is not linked into this app. " +
+                "nativescript-uxcam " + PLUGIN_VERSION + " adds it via Swift Package Manager, which requires " +
+                "NativeScript CLI 8.9.0 or newer. Upgrade the CLI and run `ns clean`, then rebuild."
+            );
+        }
         UXCam.pluginTypeVersion(PLUGIN_NAME, PLUGIN_VERSION);
         const uxConfiguration = UXCamConfiguration.alloc().initWithAppKey(configuration.userAppKey);
         uxConfiguration.enableMultiSessionRecord = configuration.enableMultiSessionRecord ?? true;
