@@ -1,6 +1,6 @@
 
 const PLUGIN_NAME = "nativescript";
-const PLUGIN_VERSION = "1.0.7";
+const PLUGIN_VERSION = "1.0.8";
 
 export class NSUXCam {
     /**
